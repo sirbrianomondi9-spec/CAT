@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyVoyage - Luxury Flight & Hotel Booking</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div class="hero-content container">
+            <h1 class="rainbow-text">SkyVoyage</h1>
+            <p class="tagline">Exclusive Luxury Flights & Hotels at Unbeatable Prices</p>
+            <a href="#booking" class="cta-btn">Explore Deals</a>
+        </div>
+        <div class="slideshow-container">
+            <div class="slide fade">
+                <img src="https://as2.ftcdn.net/v2/jpg/01/09/43/97/1000_F_109439718_TJ1wGq1kcXwsXl6p6PNcTDqEkpcsZlet.jpg" alt="Black Luxury Private Jet Flying">
+            </div>
+            <div class="slide fade">
+                <img src="https://thumbs.dreamstime.com/b/luxury-private-jet-flies-over-white-clouds-blue-sky-business-travel-concept-comfortable-flight-airliner-high-speed-367157539.jpg" alt="Private Jet Above Clouds">
+            </div>
+            <div class="slide fade">
+                <img src="https://blueskyluxurytravels.com/wp-content/uploads/2021/03/jet1-1.png" alt="Premium Private Jet in Sky">
+            </div>
+            <div class="slide fade">
+                <img src="https://thumbs.dreamstime.com/b/private-jet-plane-blue-sky-day-38122252.jpg" alt="White Private Jet Flying High">
+            </div>
+            <div class="slide fade">
+                <img src="https://i.ytimg.com/vi/IZYadI4SHpo/maxresdefault.jpg" alt="Luxury Private Jet Interior">
+            </div>
+            <div class="slide fade">
+                <img src="https://www.shutterstock.com/image-photo/dubai-uae-04-18-2022-600nw-2521772521.jpg" alt="Dubai Skyline Night Luxury">
+            </div>
+            <div class="dots">
+                <span class="dot active" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+                <span class="dot" onclick="currentSlide(4)"></span>
+                <span class="dot" onclick="currentSlide(5)"></span>
+                <span class="dot" onclick="currentSlide(6)"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nav -->
+    <nav class="glass-nav">
+        <div class="container nav-container">
+            <h2 class="rainbow-text">SkyVoyage</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#booking">Book</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section id="booking">
+            <h2 class="section-heading rainbow-text text-center">Book Your Dream Trip</h2>
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="flight">Flights</button>
+                <button class="tab-btn" data-tab="hotel">Hotels</button>
+            </div>
+
+            <!-- Flight Tab -->
+            <div id="flight" class="tab-content active card">
+                <h3 class="tab-heading rainbow-text text-center">Today's Top Private Flight Deals</h3>
+                <div class="flight-list">
+                    <div class="flight-item" data-price="45000">
+                        <strong>Nairobi → Dubai</strong><br>
+                        <small>08:30 AM → 12:45 PM | Private Jet Charter</small><br>
+                        <span class="price">KES 45,000</span> <span class="discount">20% OFF → KES 36,000</span>
+                        <button class="book-btn">Book Now</button>
+                    </div>
+                    <div class="flight-item" data-price="32000">
+                        <strong>Nairobi → Mombasa</strong><br>
+                        <small>02:15 PM → 05:30 PM | Executive Jet</small><br>
+                        <span class="price">KES 32,000</span> <span class="discount">15% OFF → KES 27,200</span>
+                        <button class="book-btn">Book Now</button>
+                    </div>
+                    <div class="flight-item" data-price="68000">
+                        <strong>Nairobi → London</strong><br>
+                        <small>10:00 PM → 06:00 AM (+1) | Long-Range Jet</small><br>
+                        <span class="price">KES 68,000</span> <span class="discount">25% OFF → KES 51,000</span>
+                        <button class="book-btn">Book Now</button>
+                    </div>
+                </div>
+
+                <form id="flightForm" novalidate>
+                    <div class="form-grid">
+                        <input type="text" id="flightFrom" placeholder="From" required>
+                        <input type="text" id="flightTo" placeholder="To" required>
+                        <input type="date" required>
+                        <input type="date" placeholder="Return">
+                        <select required><option value="" disabled selected>Passengers</option><option>1</option><option>2</option><option>3</option><option>4+</option></select>
+                    </div>
+                    <button type="submit" class="submit-btn">Confirm Booking</button>
+                </form>
+            </div>
+
+            <!-- Hotel Tab -->
+            <div id="hotel" class="tab-content card">
+                <h3 class="tab-heading rainbow-text text-center">Handpicked Luxury Stays</h3>
+                <div class="hotel-gallery">
+                    <div class="hotel-card" data-price="25000">
+                        <div class="hotel-slideshow">
+                            <img class="hotel-slide active" src="https://adoremaldives.com/storage/rooms/raffles-maldives-meradhoo/overwater-villa/Raffles-Maldives-Over-Water-Villa-Sunset.jpg" alt="Maldives Overwater Villa Sunset">
+                            <img class="hotel-slide" src="https://assets.anantara.com/image/upload/q_auto,f_auto,c_limit,w_1045/media/minor/anantara/images/anantara-dhigu-maldives-resort/accommodation/details-page/sunset-over-water-suite/new_images_april_2024/1_anantara_dhigu_maldives_resort_guest_room_sunset_over_water_suite_deck_with_loungers_sunset_v2_880x475.jpg" alt="Maldives Sunset Deck">
+                            <img class="hotel-slide" src="https://assets.vogue.com/photos/676990a56e8ca921b7594d33/master/w_1600%2Cc_limit/Screenshot%25202024-12-23%2520at%252011.32.11%2520AM.png" alt="Luxury Overwater Bungalow">
+                        </div>
+                        <div class="hotel-info">
+                            <h4>Soneva Jani Maldives</h4>
+                            <p class="hotel-desc">Overwater villa with retractable roof, private slide into lagoon, personal butler & infinity pool</p>
+                            <p class="price">KES 25,000/night <span class="discount">30% OFF → KES 17,500</span></p>
+                            <button class="book-btn">Book Now</button>
+                        </div>
+                    </div>
+
+                    <div class="hotel-card" data-price="35000">
+                        <div class="hotel-slideshow">
+                            <img class="hotel-slide active" src="https://media.istockphoto.com/id/641527336/photo/dubai-uae-the-burj-el-arab-hotel.jpg?s=612x612&w=0&k=20&c=OYBJ3cOclpqhZqqorBe5ev0DSp_JeQp-aubsIrxKMSY=" alt="Burj Al Arab Night Glow">
+                            <img class="hotel-slide" src="https://media.istockphoto.com/id/872049262/photo/illuminated-burj-al-arab-hotel-in-dubai-at-night.jpg?s=612x612&w=0&k=20&c=Zql_A3fmVwdc5n8LsHMsljAca36wrkLUHXGNkiUrCNs=" alt="Burj Al Arab Illuminated">
+                            <img class="hotel-slide" src="https://media.istockphoto.com/id/1141971956/photo/stunning-view-of-the-illuminated-dubai-skyline-during-sunset-with-the-magnificent-burj.jpg?s=612x612&w=0&k=20&c=PwH8D-zVQZDt64ayNwj5nOtaA0sgdXYvbSvhuHuXA1g=" alt="Burj with Skyline">
+                        </div>
+                        <div class="hotel-info">
+                            <h4>Burj Al Arab Dubai</h4>
+                            <p class="hotel-desc">Iconic sail-shaped hotel, Rolls-Royce transfers, 24K gold interiors & royal suite luxury</p>
+                            <p class="price">KES 35,000/night <span class="discount">20% OFF → KES 28,000</span></p>
+                            <button class="book-btn">Book Now</button>
+                        </div>
+                    </div>
+
+                    <div class="hotel-card" data-price="18000">
+                        <div class="hotel-slideshow">
+                            <img class="hotel-slide active" src="https://robbreportmonaco.com/wp-content/uploads/2024/12/CH_Aussenansicht_1.jpg" alt="Swiss Alps Luxury Hotel">
+                            <img class="hotel-slide" src="https://d1brno4kbxrfxy.cloudfront.net/wp-content/blogs.dir/14/files/2022/09/RS26981_shutterstock_1673544094-scr.jpg" alt="Alpine Snow Resort">
+                            <img class="hotel-slide" src="https://skiluxemagazine.com/wp-content/uploads/2020/08/feature-10-829x423.jpg" alt="Gstaad Palace View">
+                        </div>
+                        <div class="hotel-info">
+                            <h4>The Chedi Andermatt</h4>
+                            <p class="hotel-desc">Alpine luxury with Michelin-star dining, private ski access, spa & panoramic mountain views</p>
+                            <p class="price">KES 18,000/night <span class="discount">15% OFF → KES 15,300</span></p>
+                            <button class="book-btn">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <form id="hotelForm" novalidate>
+                    <div class="form-grid">
+                        <input type="text" id="hotelName" placeholder="Hotel Name" required>
+                        <input type="date" placeholder="Check-in" required>
+                        <input type="date" placeholder="Check-out" required>
+                        <select required><option value="" disabled selected>Guests</option><option>1</option><option>2</option><option>3</option><option>4+</option></select>
+                        <select required><option value="" disabled selected>Rooms</option><option>1</option><option>2</option></select>
+                    </div>
+                    <button type="submit" class="submit-btn">Confirm Booking</button>
+                </form>
+            </div>
+
+            <div id="receipt" class="receipt card hidden">
+                <h3 class="rainbow-text text-center">Your Booking Receipt</h3>
+                <div id="receiptDetails"></div>
+                <p class="amount rainbow-text text-center">Total Paid: <span id="totalAmount"></span></p>
+                <button onclick="generatePDF()" class="download-btn">Download Receipt (PDF)</button>
+            </div>
+        </section>
+
+        <section id="about" class="card">
+            <h2 class="section-heading rainbow-text text-center">About SkyVoyage</h2>
+            <p class="text-center">Your premium travel partner for curated luxury experiences worldwide. Private jets, exclusive hotels, real-time deals & VIP service.</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 SkyVoyage. Crafted with passion.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
